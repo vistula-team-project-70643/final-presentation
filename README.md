@@ -1,7 +1,7 @@
 # Vistula University Team project - Final Presentation
 
 ## Topics:
-- How to Run AI models locally 
+- How to Run AI models locally: https://vistulaedu-my.sharepoint.com/:p:/g/personal/ffarruk1_stu_vistula_edu_pl/IQArRCZcfMTGSrSf74Cyov-RAamjTpS409ju3l_vnWRXQ9U?e=KMg45X
 - Building LLM-powered python applications 
 - AI embedding and vector databases 
 - AI agents and tool calling. 
