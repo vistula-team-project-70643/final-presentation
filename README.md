@@ -18,7 +18,6 @@
 ## Links
 - GitHub repository: https://github.com/vistula-team-project-70643/final-presentation
 - YouTube recording: https://youtu.be/zSmHMSLTGtw
-- PowerPoint: 
 
 ## Learning objectives
 After watching this presentation, viewers will understand:
